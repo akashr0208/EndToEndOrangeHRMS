@@ -74,4 +74,6 @@ console.log(await page.locator('#country').nth(4).textContent());
 
 await expect(page.getByText('Colombia')).toBeVisible();
 
+
+
 });

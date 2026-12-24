@@ -18,7 +18,7 @@ await expect(page.getByText('Full Name').first()).toBeVisible();
 
 await page.locator('#userName').fill('John Doe');
 
-await page.locator('#userEmail').fill('test@gmail.com');
+await page.locator('#userEmail').fill('akashbr0208@gmail.com');
 
 await page.locator('#currentAddress').fill('123 Main St');
 
