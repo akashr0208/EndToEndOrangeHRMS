@@ -36,7 +36,7 @@ await expect(page).toHaveURL('https://www.saucedemo.com/inventory.html');
 
 await expect(page.locator('.title')).toHaveText('Products');
 
-await expect(page.locator(.title)).filter({hasText: 'Products'}).toBeVisible(Swas labs);
+await expect(page.locator('.title')).filter({hasText: 'Products'}).toBeVisible();
 
 });
 
